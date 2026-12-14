@@ -2,7 +2,7 @@
   "_id": "xo53DPBk7FOawgzw",
   "author": "E9zWf1a6ounUt7Ro",
   "command": "game.pf2eeidolonhelper.extendBoost(actor);",
-  "img": "systems/pf2e/icons/spells/extend-boost.webp",
+  "img": "icons/magic/life/cross-embers-glow-yellow-purple.webp",
   "name": "Extend Boost",
   "ownership": {
     "default": 1

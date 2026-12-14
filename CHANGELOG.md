@@ -1,5 +1,8 @@
 # Changelog
 
+## Version 0.3.9
+- Add Increased Reach effect
+
 ## Version 0.3.8
 - Fix compatibility
 

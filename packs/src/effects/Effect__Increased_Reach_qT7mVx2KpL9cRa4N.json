@@ -1,0 +1,68 @@
+{
+  "_id": "qT7mVx2KpL9cRa4N",
+  "img": "icons/magic/nature/root-vine-beanstalk-moon.webp",
+  "name": "Effect: Increased Reach",
+  "system": {
+    "description": {
+      "value": "<p>Your reach increases by 5 feet for your next melee Strike, Disarm, Shove, or Trip. The effect is removed after that roll.</p>"
+    },
+    "duration": {
+      "expiry": null,
+      "sustained": false,
+      "unit": "unlimited",
+      "value": -1
+    },
+    "level": {
+      "value": 1
+    },
+    "rules": [
+      {
+        "key": "ActiveEffectLike",
+        "mode": "add",
+        "path": "system.attributes.reach.base",
+        "phase": "afterDerived",
+        "value": 5
+      },
+      {
+        "key": "FlatModifier",
+        "label": "Tendril Strike",
+        "selector": "attack-roll",
+        "value": 0,
+        "removeAfterRoll": [
+          {
+            "or": [
+              {
+                "and": [
+                  "action:strike",
+                  "item:melee"
+                ]
+              },
+              "action:disarm",
+              "action:shove",
+              "action:trip"
+            ]
+          }
+        ]
+      }
+    ],
+    "source": {
+      "value": ""
+    },
+    "start": {
+      "initiative": null,
+      "value": 0
+    },
+    "target": null,
+    "tokenIcon": {
+      "show": true
+    },
+    "traits": {
+      "rarity": "common",
+      "value": []
+    },
+    "slug": "effect-increased-reach"
+  },
+  "type": "effect",
+  "effects": [],
+  "_key": "!items!qT7mVx2KpL9cRa4N"
+}
